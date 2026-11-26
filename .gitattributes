@@ -1,0 +1,4 @@
+# Preserve vendored bytes so the recorded hashes survive checkout on Windows.
+/third_party/verl/gsm8k.py -text
+/third_party/verl/LICENSE -text
+/third_party/verl/Notice.txt -text

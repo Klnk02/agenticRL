@@ -1,0 +1,10 @@
+# Local dependencies, generated artifacts and private notes are never staged.
+.venv*/
+.upstream/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+证据/本地/
+*.jsonl
